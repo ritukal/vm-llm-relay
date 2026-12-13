@@ -1,0 +1,4 @@
+/queue/
+/.worker-lock/
+__pycache__/
+.env
